@@ -4,6 +4,7 @@ page_type: "project"
 title: "Emerald Kingdom"
 description: "A tabletop RPG sourcebook inspired by the world of Oz."
 with-link: "/emerald-kingdom-compendium"
+link-label: "Emerald Kingdom compendium"
 tags:
   - "print"
   - "editorial"
