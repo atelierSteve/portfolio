@@ -37,7 +37,11 @@ layout: default
 
 {% if page.with-link %}
   <a class="project-link" href="{{ page.with-link | relative_url | escape }}" target="_blank" rel="noopener noreferrer">
-    View Page →
+    {% if page.link-label %}
+      {{ page.link-label | escape }} →
+    {% else %}
+      View Page →
+    {% endif %}
   </a>
 {% endif %}
 
